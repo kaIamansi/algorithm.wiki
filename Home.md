@@ -1,1 +1,1 @@
-Welcome to the algorithm wiki!
+알고리즘이나 자료구조 지식, 기법을 공유하는 곳입니다.
