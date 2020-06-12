@@ -7,7 +7,7 @@
 + 최단경로 알고리즘
     + [다익스트라 알고리즘](https://github.com/kaIamansi/algorithm/wiki/%EB%8B%A4%EC%9D%B5%EC%8A%A4%ED%8A%B8%EB%9D%BC-(dijkstra)-%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98)
 + 탐색 알고리즘
-    + [DFS와 BFS]()
+    + [DFS와 BFS](https://github.com/kaIamansi/algorithm/wiki/DFS%EC%99%80-BFS)
 #### 집합
 + [유니온파인드](https://github.com/kaIamansi/algorithm/wiki/%EC%9C%A0%EB%8B%88%EC%98%A8-%ED%8C%8C%EC%9D%B8%EB%93%9C-(%EC%84%9C%EB%A1%9C%EC%86%8C-%EC%A7%91%ED%95%A9))
 #### Dynamic Programming
